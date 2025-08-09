@@ -29,4 +29,14 @@ export default [
     color: "#b08bf1ff",
     on: false,
   },
+  {
+    id: 7,
+    color: "#100326ff",
+    on: false,
+  },
+  {
+    id: 8,
+    color: "#034712ff",
+    on: true,
+  },
 ];

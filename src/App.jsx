@@ -11,12 +11,11 @@ function App(props) {
   }
 
 const buttonElement = pads.map(pad =>(
-  // <button style={styles} className='padDesign' key={pad.id} ></button>
   <Pad key={pad.id} color={pad.color} on={pad.on} />
 ))
   return (
     <>
-     <div style={styles} className='padDesign'>
+     <div style={styles} >
       {buttonElement}
      </div>
     </>

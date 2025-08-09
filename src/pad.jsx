@@ -1,8 +1,8 @@
 import './App.css'
 
 export default function pads(props){
-
+        console.log(props.on)
     return (
-        <button  style={{backgroundColor:props.color}}></button>
+        <button className={props.on ? "on" : undefined}  style={{backgroundColor:props.color}}></button>
     )
 };
